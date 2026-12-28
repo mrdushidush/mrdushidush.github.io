@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://mrdushidush.github.io/dustlight/sitemap.xml
+Sitemap: https://mrdushidush.github.io/claudette/sitemap.xml
